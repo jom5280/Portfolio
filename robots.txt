@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://madobrands.in/sitemap.xml

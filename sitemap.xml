@@ -1,48 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://madobrands.in/</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/about.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/work.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/contact.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/branding.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/packaging.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/digital-marketing.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/artworking.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://madobrands.in/thank-you.html</loc>
-    <lastmod>2026-02-25</lastmod>
-    <priority>0.5</priority>
-  </url>
+<url><loc>https://madobrands.in/about.html</loc></url>
+<url><loc>https://madobrands.in/adaptations.html</loc></url>
+<url><loc>https://madobrands.in/artworking.html</loc></url>
+<url><loc>https://madobrands.in/blog.html</loc></url>
+<url><loc>https://madobrands.in/branding-agency-kerala.html</loc></url>
+<url><loc>https://madobrands.in/branding.html</loc></url>
+<url><loc>https://madobrands.in/contact.html</loc></url>
+<url><loc>https://madobrands.in/cookie-policy.html</loc></url>
+<url><loc>https://madobrands.in/creative-agency-kottayam.html</loc></url>
+<url><loc>https://madobrands.in/digital-marketing.html</loc></url>
+<url><loc>https://madobrands.in/fashion-lifestyle-brands.html</loc></url>
+<url><loc>https://madobrands.in/food-fmcg-brands.html</loc></url>
+<url><loc>https://madobrands.in/graphic-design-agency-kerala.html</loc></url>
+<url><loc>https://madobrands.in/</loc></url>
+<url><loc>https://madobrands.in/international-businesses-agencies.html</loc></url>
+<url><loc>https://madobrands.in/jewellery-luxury-brands.html</loc></url>
+<url><loc>https://madobrands.in/logo-design-company-kerala.html</loc></url>
+<url><loc>https://madobrands.in/marketing-agency-kerala.html</loc></url>
+<url><loc>https://madobrands.in/motion-graphics.html</loc></url>
+<url><loc>https://madobrands.in/packaging-design-company-india.html</loc></url>
+<url><loc>https://madobrands.in/packaging-design-kerala.html</loc></url>
+<url><loc>https://madobrands.in/packaging.html</loc></url>
+<url><loc>https://madobrands.in/pricing.html</loc></url>
+<url><loc>https://madobrands.in/privacy-policy.html</loc></url>
+<url><loc>https://madobrands.in/terms-conditions.html</loc></url>
+<url><loc>https://madobrands.in/white-label-design-agency.html</loc></url>
+<url><loc>https://madobrands.in/work.html</loc></url>
 </urlset>
